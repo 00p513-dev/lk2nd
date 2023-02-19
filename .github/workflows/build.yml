@@ -1,0 +1,28 @@
+name: msm8953-secondary
+ 
+on:
+    push:
+        branches: [ main ]
+
+    workflow_dispatch:
+
+env:
+    TZ: UTC
+
+jobs: 
+    build: 
+        runs-on: ubuntu-latest
+        steps: 
+            - 
+                uses: actions/checkout@v2
+            -
+                name: Installing toolchain
+                run: sudo apt install dtc binutils-arm-none-eabi gcc-arm-none-eabi
+            -
+                name: Building lk2nd
+                run: make TOOLCHAIN_PREFIX=arm-none-eabi- msm8953-secondary
+            -
+                uses: actions/upload-artifact@v3
+                with:
+                    name: lk2nd.img
+                    path: build-msm8953-secondary/lk2nd.img
