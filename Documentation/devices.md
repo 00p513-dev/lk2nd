@@ -128,6 +128,7 @@
 - Asus Zenfone 3 ZE520KL/ZE552KL (zenfone3)
 - Billion Capture+ (rimob)
 - Fairphone 3
+- HiHi 3 (41kh) (requires flashing [minimal DTBO](#minimal-dtb-overlay)) 
 - Huawei Maimang 5 / Nova Plus / G9 (Plus) (milan)
 - Huawei Nova (cannes)
 - Lenovo P2 (kuntao)
